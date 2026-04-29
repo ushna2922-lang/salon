@@ -1,0 +1,2 @@
+# salon
+basic for salon
