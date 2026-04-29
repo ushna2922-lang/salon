@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Signature Salon | Faisalabad</title>
+    <!-- Google Fonts & Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #c5a059;
+            --dark: #1a1a1a;
+            --light: #ffffff;
+            --gray: #f4f4f4;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        /* Navigation */
+        nav {
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: var(--light);
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary);
+        }
+
+        .nav-links a {
+            margin-left: 20px;
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+        }
+
+        /* Hero */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4rem;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 40px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #a8874a;
+        }
+
+        /* Sections */
+        section {
+            padding: 80px 5%;
+        }
+
+        h2 {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 3rem;
+            margin-bottom: 40px;
+        }
+
+
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .card {
+            padding: 30px;
+            background: var(--gray);
+            text-align: center;
+            border-radius: 40px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background: #eee;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 10px;
+        }
+
+        .gallery img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 23px;
+        }
+
+        /* Contact */
+        .contact {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+        }
+
+        .contact a {
+            color: var(--primary);
+            display: block;
+            margin: 10px 0;
+            text-decoration: none;
+        }
+
+        /* WhatsApp Float */
+        .wa-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: #25D366;
+            color: white;
+            padding: 9px 20px;
+            border-radius: 50px;
+            font-size: 29px;
+            z-index: 999;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .nav-links {
+                display: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">SIGNATURE</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero" id="home">
+        <h1>Signature Salon</h1>
+        <p>Premium Grooming & Beauty Services in Faisalabad</p>
+        <a href="https://wa.me/923000000000" class="btn">Book Now</a>
+    </header>
+
+    <section id="about"
+        style="height: 70vh; display: flex; align-items: center; justify-content: center; flex-direction: column;">
+        <h2>About Us</h2>
+        <p style="max-width: 700px; margin: auto; text-align: center;">At Signature, we redefine elegance. Located in
+            the heart of Faisalabad, our expert stylists use premium products to ensure you leave looking your absolute
+            best.</p>
+    </section>
+
+    <section id="services" style="background: #c59f5967; height: 90vh;">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <div class="card"><i class="fas fa-cut"></i>
+                <h3>Haircut & Styling</h3>
+                <p>Precision cuts for all hair types.</p>
+            </div>
+            <div class="card"><i class="fas fa-spa"></i>
+                <h3>Facial Treatments</h3>
+                <p>Rejuvenate your skin with our glow facials.</p>
+            </div>
+            <div class="card"><i class="fas fa-paint-brush"></i>
+                <h3>Beard Grooming</h3>
+                <p>Professional trimming and shaping.</p>
+            </div>
+            <div class="card"><i class="fas fa-magic"></i>
+                <h3>Bridal Packages</h3>
+                <p>Custom looks for your big day.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery">
+        <h2>Gallery</h2>
+        <div class="gallery">
+            <img src="https://images.pexels.com/photos/1319459/pexels-photo-1319459.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Salon">
+            <img src="https://images.pexels.com/photos/3993444/pexels-photo-3993444.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Service">
+            <img src="https://images.unsplash.com/photo-1600948836101-f9ffda59d250?auto=format&fit=crop&w=500"
+                alt="Styling">
+            <img src="https://images.pexels.com/photos/3738343/pexels-photo-3738343.jpeg?auto=compress&cs=tinysrgb&w=500"
+                alt="Interior">
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Visit Us</h2>
+        <p>Main Boulevard, Faisalabad, Pakistan</p>
+        <a href="tel:+923000000000"><i class="fas fa-phone"></i> +92 300 0000000</a>
+        <a href="mailto:info@signature.com"><i class="fas fa-envelope"></i> info@signature.com</a>
+    </section>
+
+    <a href="https://wa.me/923000000000" class="wa-float"><i class="fab fa-whatsapp"></i></a>
+
+    <script>
+        // Smooth Scroll effect
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({ behavior: 'smooth' });
+            });
+        });
+    </script>
+</body>
+
+</html>
